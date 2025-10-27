@@ -1,50 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# 🎙️ Voice Assistant Web App
 
-## Getting Started
+An interactive AI-powered voice assistant built using **Next.js**, **OpenAI GPT API**, and the **Web Speech API**.  
+It listens to user speech, transcribes it, sends it to GPT for processing, and responds both as text and voice — creating a natural, real-time conversational experience.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-### Environment variables
+- 🎤 **Voice Input:** Uses the Web Speech API to capture and transcribe user speech.
+- 💬 **AI Responses:** Integrates with the OpenAI GPT API to generate intelligent responses.
+- 🔊 **Voice Output:** Uses SpeechSynthesis API to speak responses aloud.
+- 🧠 **Real-Time Interaction:** Displays live conversation with animated chat bubbles.
+- 🎨 **Modern UI:** Built using Tailwind CSS and Framer Motion for smooth animations and responsive design.
+- ⚙️ **Settings Panel:** Includes options to toggle voice, clear chat history, and switch between text/voice mode.
+- 💾 **Environment Security:** Stores OpenAI API key in `.env.local` for secure server-side usage.
 
-Create a `.env.local` file in the project root with:
+---
 
-```
-OPENAI_API_KEY=your_openai_api_key_here
-```
+## 🛠️ Tech Stack
 
-Restart the dev server after adding or changing environment variables. `.env*` files are ignored by Git via `.gitignore`.
+- **Frontend:** Next.js, React, Tailwind CSS, Framer Motion  
+- **AI Integration:** OpenAI GPT API  
+- **Voice APIs:** Web Speech API (SpeechRecognition), SpeechSynthesis API  
+- **Hosting:** Vercel (recommended)  
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## 🧩 Installation
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/zorothelost123/voice-assistant
+   cd voice-assistant
+   ```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. **Set up environment variables**
+   Create a file named `.env.local` in the root directory and add your OpenAI API key:
+   ```
+   NEXT_PUBLIC_OPENAI_API_KEY=your_api_key_here
+   ```
 
-## Learn More
+4. **Run the app**
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+5. Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📸 UI Preview
 
-## Deploy on Vercel
+*(Optional — you can drag screenshots of your web app here once uploaded to GitHub)*
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+## 🧑‍💻 How It Works
+
+1. **User speaks a query** through the browser’s microphone.  
+2. The **Web Speech API** transcribes the audio into text.  
+3. The transcribed text is sent to **OpenAI GPT API** for response generation.  
+4. The assistant’s reply is:
+   - Displayed on-screen as an animated chat bubble, and  
+   - Spoken aloud using **SpeechSynthesis API**.  
+5. Conversation history updates dynamically with each interaction.
+
+---
+
+## 💡 Future Enhancements
+
+- Add multilingual voice recognition  
+- Integrate context memory across sessions  
+- Include downloadable chat transcripts  
+- Add voice customization for assistant replies  
+
+---
+
+## 📄 License
+
+This project is open-source under the **MIT License**.
+
+---
+
+## 👤 Author
+
+**Akhil Cherupalli**  
+Java Full Stack Developer | AIML Engineer  
+📧 [akhilyeswanth5@gmail.com](mailto:akhilyeswanth5@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/akhil-cherupalli-b56a61246/)
